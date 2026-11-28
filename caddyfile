@@ -6,6 +6,10 @@ lin.nano.properties {
         reverse_proxy 127.0.0.1:7681
 }
 
+codex-inbox.nano.properties {
+        reverse_proxy 127.0.0.1:4310
+}
+
 # -----------------------------------------------------------------------------
 
 nano.properties, www.nano.properties {
