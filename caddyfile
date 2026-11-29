@@ -2,11 +2,13 @@ anna.nano-props.asia {
         reverse_proxy 127.0.0.1:32100
 }
 
-lin.nano.properties {
-        reverse_proxy 127.0.0.1:7681
+# -----------------------------------------------------------------------------
+
+g.nano.properties {
+        reverse_proxy 127.0.0.1:32100
 }
 
-codex-inbox.nano.properties {
+ci.nano.properties {
         reverse_proxy 127.0.0.1:4310
 }
 
